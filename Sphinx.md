@@ -15,3 +15,5 @@ Wynik
 
 
 <img width="1874" height="977" alt="image" src="https://github.com/user-attachments/assets/53b0a166-697d-421f-8fac-a6e156a2bdab" />
+<img width="1104" height="573" alt="image" src="https://github.com/user-attachments/assets/06922985-26d3-458d-ad84-78f1fd2b309f" />
+
